@@ -1,0 +1,1 @@
+import {NextResponse} from 'next/server'; import {EVENT_AWAL} from '@/lib/data'; export async function GET(){ return NextResponse.json(EVENT_AWAL); }
